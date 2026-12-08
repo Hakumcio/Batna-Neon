@@ -1,1 +1,2 @@
-# Batna-Neon
+# Batna Neon
+Upload the contents of this folder to the root of a GitHub repository and enable GitHub Pages. For Electron Builder, copy icons/icon-512.png to icon.png and all six windows-icons PNGs into build/appx. Set build.win.icon to icon.png, use the exact Partner Center identity and publisher, and restrict build.files to the wrapper main.js, package.json and icon.png. Run npx electron-builder --win appx --x64. Extract the resulting APPX into a separate check folder and verify all six assets before submission.
